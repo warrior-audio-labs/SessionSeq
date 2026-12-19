@@ -1,0 +1,27 @@
+{
+  "slug": "SessionSeq",
+  "name": "SessionSeq",
+  "version": "2.0.1",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SessionSeq",
+  "manualUrl": "https://github.com/warrior-audio-labs/SessionSeq",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SessionSeq",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SessionSeq",
+      "name": "SessionSeq",
+      "description": "Accessible scene launcher for Sample Jockey and generic targets with focused editing, queued launch, follow actions, and CV/gate outputs.",
+      "tags": [
+        "Utility",
+        "Sequencer",
+        "Controller"
+      ]
+    }
+  ]
+}

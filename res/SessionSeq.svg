@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="223.5mm" height="128.5mm" viewBox="0 0 223.5 128.5">
+<rect width="223.5" height="128.5" fill="#1f2630"/>
+<rect x="0.3" y="0.3" width="222.9" height="127.9" fill="none" stroke="#4a5560"/>
+<text x="111.75" y="6" font-family="Arial, sans-serif" font-size="5" fill="#f0f0f0" text-anchor="middle" font-weight="bold">SessionSeq</text>
+
+<text x="8" y="12" font-family="Arial, sans-serif" font-size="2.4" fill="#aab3bd">Transport</text>
+<text x="15.24" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Clock Src</text>
+<text x="40.64" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">BPM</text>
+<text x="55.88" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Clks/Bar</text>
+<text x="76.2" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Run</text>
+<text x="96.5" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Reset</text>
+<text x="120.2" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Quantize</text>
+<text x="143.9" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Trig Len</text>
+<text x="15.24" y="33" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Clock In</text>
+<text x="40.64" y="33" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Run In</text>
+<text x="66.04" y="33" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Reset In</text>
+<text x="91.44" y="33" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Clock Out</text>
+<text x="116.84" y="33" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Run Out</text>
+<text x="142.24" y="33" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Reset Out</text>
+
+<text x="8" y="45" font-family="Arial, sans-serif" font-size="2.4" fill="#aab3bd">Scene Control</text>
+<text x="15.24" y="49" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Scene Count</text>
+<text x="40.64" y="49" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Selected</text>
+<text x="66.04" y="49" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Active</text>
+<text x="91.44" y="49" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Queued</text>
+<text x="116.84" y="49" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Queue</text>
+<text x="142.24" y="49" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Launch Now</text>
+<text x="167.64" y="49" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Cancel Q</text>
+<text x="193.04" y="49" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Stop All</text>
+
+<text x="8" y="62" font-family="Arial, sans-serif" font-size="2.4" fill="#aab3bd">Scene Settings (Selected Scene)</text>
+<text x="15.24" y="66" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Length</text>
+<text x="40.64" y="66" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Follow</text>
+<text x="66.04" y="66" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Target</text>
+<text x="91.44" y="66" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Rnd Start</text>
+<text x="116.84" y="66" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Rnd End</text>
+<text x="142.24" y="66" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Scene CV</text>
+
+<text x="8" y="79" font-family="Arial, sans-serif" font-size="2.4" fill="#aab3bd">Target Editor (Selected Scene + Target)</text>
+<text x="15.24" y="83" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Sel Target</text>
+<text x="40.64" y="83" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Bank</text>
+<text x="66.04" y="83" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Action</text>
+<text x="116.84" y="83" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">CV1 Mode</text>
+<text x="142.24" y="83" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">CV2 Mode</text>
+<text x="167.64" y="83" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">CV Out 1</text>
+<text x="193.04" y="83" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">CV Out 2</text>
+
+<text x="8" y="95" font-family="Arial, sans-serif" font-size="2.4" fill="#aab3bd">SJ Action Outputs</text>
+<text x="15.24" y="99" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">SJ 1</text>
+<text x="38.94" y="99" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">SJ 2</text>
+<text x="62.64" y="99" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">SJ 3</text>
+<text x="86.34" y="99" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">SJ 4</text>
+<text x="110.04" y="99" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">SJ 5</text>
+<text x="133.74" y="99" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">SJ 6</text>
+<text x="157.44" y="99" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">SJ 7</text>
+<text x="181.14" y="99" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">SJ 8</text>
+<text x="8" y="109" font-family="Arial, sans-serif" font-size="2.4" fill="#aab3bd">Generic Action Outputs / Inputs</text>
+<text x="15.24" y="113" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Gen 1</text>
+<text x="38.94" y="113" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Gen 2</text>
+<text x="62.64" y="113" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Gen 3</text>
+<text x="86.34" y="113" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Gen 4</text>
+<text x="110.04" y="113" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Gen 5</text>
+<text x="133.74" y="113" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Gen 6</text>
+<text x="157.44" y="113" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Gen 7</text>
+<text x="181.14" y="113" font-family="Arial, sans-serif" font-size="2.0" fill="#d7dde2" text-anchor="middle">Gen 8</text>
+<text x="15.24" y="121" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Scene CV In</text>
+<text x="40.64" y="121" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Queue/Lnch</text>
+<text x="66.04" y="121" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Stop All In</text>
+</svg>
